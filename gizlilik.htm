@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ezan Vakti · Gizlilik Politikası</title>
+<meta name="description" content="Ezan Vakti uygulamasının gizlilik politikası ve Hatim verilerinin silinmesi.">
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #FBF7EF; color: #2A1A0A;
+         line-height: 1.6; padding: 32px 20px 64px; max-width: 680px; margin: auto; }
+  h1 { font-family: Georgia, serif; color: #3A2410; font-size: 30px; margin: 0 0 4px; }
+  h2 { font-family: Georgia, serif; color: #3A2410; font-size: 21px; margin: 32px 0 8px; }
+  p, li { font-size: 16px; }
+  .muted { color: #6B5A47; }
+  a { color: #8A4A10; }
+  .box { background: #FFFFFF; border: 1px solid #EADFCB; border-radius: 14px; padding: 14px 18px; }
+</style>
+</head>
+<body>
+<h1>Gizlilik Politikası</h1>
+<p class="muted">Ezan Vakti · Son güncelleme: 26 Aralık 2026</p>
+
+<p>Ezan Vakti, Türkiye için ücretsiz bir namaz vakti uygulamasıdır. Bu sayfa uygulamanın hangi verileri,
+neden ve nerede kullandığını anlatır. Kısaca: vakitler internetsiz, telefonunda hesaplanır; seni tanıyan
+bir hesap, e-posta ya da telefon numarası istemiyoruz.</p>
+
+<h2>1. Yalnız telefonunda kalan bilgiler</h2>
+<ul>
+  <li><b>Seçtiğin ilçe ve ayarların</b> (bildirimler, yazı boyutu, zikir sayacı) yalnız telefonunda saklanır.</li>
+  <li><b>Konum:</b> Yalnız “Konumumu kullan”a bastığında, bir kez ve <i>yaklaşık</i> konum olarak okunur;
+    en yakın ilçeyi bulmak için kullanılır. Konum telefondan çıkmaz ve kaydedilmez; saklanan yalnız seçtiğin ilçedir.
+    Arka planda konum okunmaz.</li>
+  <li><b>Bildirimler ve widget'lar</b> telefonun kendi zamanlayıcısıyla çalışır; sunucudan gönderilmez.</li>
+  <li><b>Kıble pusulası</b> telefonun yön algılayıcısını kullanır; bu veri hiçbir yere gönderilmez.</li>
+</ul>
+
+<h2>2. Reklamlar (Google AdMob)</h2>
+<p>Uygulama ücretsizdir ve Ana Sayfa ile İmsakiye'de reklam gösterir. Reklamlar Google AdMob tarafından sunulur.
+AdMob; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için telefonun reklam kimliğini, IP adresini,
+cihaz bilgilerini (model, işletim sistemi, dil) ve reklam etkileşimlerini kullanabilir. Bu veriler Google'ın
+politikalarına tabidir: <a href="https://policies.google.com/technologies/ads?hl=tr">Google reklam politikası</a>.
+Reklam kimliğini telefonunun ayarlarından sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsin.</p>
+
+<h2>3. Hatim Halkası</h2>
+<p>Hatim Halkası'nı kullanırsan, halkayı aileninle ve arkadaşlarınla paylaşabilmek için şu bilgiler
+sunucuda (Supabase bulut veritabanı) saklanır:</p>
+<ul>
+  <li>Uygulamanın senin için otomatik açtığı <b>anonim bir kimlik</b> (e-posta, telefon ya da ad istemez),</li>
+  <li>Halkada görünmesi için <b>kendi yazdığın ad</b> (takma ad olabilir),</li>
+  <li>Kurduğun ya da katıldığın <b>halkaların adı</b>, aldığın ve okuduğun <b>cüzler</b> ve bunların tarihleri.</li>
+</ul>
+<p>Bu bilgileri yalnız aynı halkanın üyeleri görebilir. Hatim'i hiç kullanmazsan sunucuya hiçbir bilgi gitmez.</p>
+
+<h2 id="hesap-silme">4. Hatim verilerinin silinmesi</h2>
+<div class="box">
+  <p><b>Uygulamadan:</b> Ayarlar → <b>Hatim verilerimi sil</b>. Anonim kimliğin ve tüm Hatim verilerin sunucudan
+  hemen ve kalıcı olarak silinir:</p>
+  <ul>
+    <li>Kurduğun halkalar (üyeleri ve cüzleriyle) silinir.</li>
+    <li>Katıldığın halkalardan çıkarılırsın; okumakta olduğun cüzler boşalır.</li>
+    <li>Okuyup bitirdiğin cüzler, hatim yarım kalmasın diye halkada adsız olarak “okundu” görünmeye devam eder.</li>
+  </ul>
+  <p><b>Uygulamayı sildiysen:</b> Anonim kimlik telefondaydı; uygulamayı silmek sunucudaki veriyi silmez.
+  Bu durumda halkanın davet kodunu ve görünen adını yazarak <a href="mailto:destek@ezanvakti.example">destek@ezanvakti.example</a>
+  adresinden silme isteyebilirsin; istek 30 gün içinde yerine getirilir.</p>
+</div>
+
+<h2>5. Paylaşım ve satış</h2>
+<p>Verilerini satmıyoruz. Yukarıdaki hizmet sağlayıcılar (Google AdMob, Supabase) dışında kimseyle paylaşmıyoruz.
+Bu sağlayıcıların sunucuları Türkiye dışında olabilir.</p>
+
+<h2>6. Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir ve bilerek 13 yaşından küçüklerden veri toplamaz.</p>
+
+<h2>7. Hakların (KVKK)</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında verilerine erişme, düzeltilmesini ve silinmesini
+isteme haklarına sahipsin. Bunun için <a href="mailto:destek@ezanvakti.example">destek@ezanvakti.example</a>
+adresine yazabilirsin.</p>
+
+<h2>8. Değişiklikler</h2>
+<p>Bu politika değişirse güncel hali bu sayfada, tarihiyle yayımlanır.</p>
+</body>
+</html>
